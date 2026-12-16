@@ -9,6 +9,7 @@ Electronics engineer in Costa Rica. I spent 3.5 years verifying safety-critical 
 
 | Repository | What it shows |
 |---|---|
+| [automated-test-app](https://github.com/AndresFSanchezB/automated-test-app) | Python Hardware-in-the-Loop test framework: procedures from Excel or a GUI editor, a command dictionary, a `.tps` generator, a runner with HTML reports, simulated instruments or a real Arduino UNO R4 DUT, golden end-to-end test and CI |
 | [VLSI-RTL-portafolio](https://github.com/AndresFSanchezB/VLSI-RTL-portafolio) | Verilog RTL and testbenches, a fixed-point IIR filter checked bit-exact over 40,372 samples, FPGA designs on the Arty A7 with Vivado |
 | [embedded_portafolio](https://github.com/AndresFSanchezB/embedded_portafolio) | Bare-metal C on two PIC18F4550 boards: I2C LCD, ultrasonic ranging, a UART link between boards and PWM motor control |
 | [oracle-sql-portafolio](https://github.com/AndresFSanchezB/oracle-sql-portafolio) | Oracle SQL on a help desk database: joins, NULL logic, date ranges and the mistakes behind common support tickets |
@@ -28,4 +29,4 @@ C · Python · Verilog · SQL · Git · Xilinx Vivado · MPLAB X · KiCad · Pol
 
 Spanish (native) · English (advanced) · German (basic)
 
-[LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-s%C3%A1nchez-beins-394386251)
+[LinkedIn](https://www.linkedin.com/in/andressanchezbeins/)
